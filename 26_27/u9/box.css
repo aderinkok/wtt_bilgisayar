@@ -1,0 +1,89 @@
+.test{
+    border:1px solid #000;
+
+    /*
+    padding-top: 50px;
+    padding-right: 30px;
+    padding-bottom: 50px;
+    padding-left: 80px;
+    padding: TOP RIGHT BOTTOM LEFT;
+    padding: TOP LEFT/RIGHT BOTTOM;
+    padding: TOP/BOTTOm RIGHT/LEFT;
+    */
+    padding: 25px;
+
+    /*
+    margin: TOP RIGHT BOTTOM LEFT;
+    margin: TOP LEFT/RIGHT BOTTOM;
+    margin: TOP/BOTTOm RIGHT/LEFT;
+    */
+    margin: 25px;
+}
+.test{
+    display:inline;
+}
+.kutu{
+display:inline-block;
+width:100px;
+height:100px;
+margin:5px;
+/*
+max-width: 500px;
+min-height: 200px;
+*/
+
+}
+.kirmizi {background-color: #f00;}
+.yesil {background-color: #0f0;
+   /* display:none;*/
+   visibility: hidden;
+}
+.mavi {background-color: #00f;
+overflow: scroll-x;
+}
+
+.container{
+    width: 100%;
+    height: 50px;
+   
+    margin-bottom:100px;
+}
+a:link{
+     margin: 5px;
+    text-decoration: none;
+    color: #fd0000;
+     border: 1px solid #a6ff00;
+     padding:5px;
+     border-radius: 10px;
+}
+a,a:visited{
+    margin: 5px;
+    text-decoration: none;
+    color: #000;
+     border: 1px solid #000;
+     padding:5px;
+     border-radius: 10px;
+}
+
+a:hover{
+    background-color: #000;
+    color: #fff;
+}
+a:focus{
+    background-color: #000;
+    color: #fff;
+}
+
+a:active{
+    background-color: #f00;
+    color: #fff;
+}
+img {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  z-index: -1;
+}
+
+
+

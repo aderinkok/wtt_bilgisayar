@@ -1,0 +1,21 @@
+body {
+  font-size: 30px; /* Base font size */
+}
+html{
+    font-size:70px;
+}
+
+h1 {
+  font-size: 2.5em; /* 2.5 * 16 = 40px */
+}
+
+h2 {
+  font-size: 1.875em; /* 1.875 * 16 = 30px */
+}
+.test{
+      font-size: 1rem; /* Base font size */
+}
+p {
+  font-size: 1.5rem; /* 1 * 16 = 16px */
+
+}
